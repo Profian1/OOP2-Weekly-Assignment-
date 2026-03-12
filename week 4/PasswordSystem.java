@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class PasswordSystem {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String password;
+        final String CORRECT = "1234";
+
+        do {
+            System.out.print("Enter password: ");
+            password = scanner.next();
+
+            if (!password.equals(CORRECT)) {
+                System.out.println("Incorrect password. Try again.");
+            }
+        } while (!password.equals(CORRECT));
+
+        System.out.println("Access Granted.");
+        scanner.close();
+    }
+}
